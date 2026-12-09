@@ -82,13 +82,13 @@ Turning technical ideas into real-world products.
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,go,rust,typescript,javascript,python" />
+  <img src="https://skillicons.dev/icons?i=php,cs,go,rust,typescript,javascript,python" />
 </p>
 
 ### Frameworks & Runtime
 
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,nodejs" />
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,dotnet" />
 </p>
 
 ### Databases & Messaging
